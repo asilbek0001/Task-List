@@ -54,3 +54,25 @@ button {
     background: none;
     margin-left: 10px;
 }
+/* 📱 Mobilga moslash */
+@media (max-width: 600px) {
+    body {
+        padding: 20px; /* Yonlardan bo‘sh joy */
+    }
+    input {
+        width: 100%; /* Input to‘liq kenglikka chiqadi */
+        margin-bottom: 10px; /* Tugmadan ajratish */
+    }
+    .add-btn {
+        width: 100%; /* Tugma ham to‘liq kenglik */
+        margin-left: 0;
+        margin-bottom: 10px;
+    }
+    .task {
+        flex-direction: column; /* Yonma-yon emas, ustma-ust joylashadi */
+        align-items: flex-start; /* Chapga tekislash */
+    }
+    .task h1 {
+        margin-bottom: 8px; /* Tugmalardan ajratish */
+    }
+}
